@@ -1,0 +1,697 @@
+/* ==========================================================================
+   ANTOC UR Future — styles.css (Mobile-First, Nakula Dark Editorial Theme)
+   Created by: Carra Hines
+   Palette: Obsidian Black (#0D0C0C), Midnight Ink Blue (#060D26),
+            Soft Off-White (#F2F0EF), Muted Slate Gray (#737373),
+            Nakula Flame Orange (#F14A16)
+   ========================================================================== */
+
+:root {
+  --obsidian: #0D0C0C;
+  --midnight: #060D26;
+  --offwhite: #F2F0EF;
+  --muted-text: #B8B6B4;
+  --slate: #737373;
+  --orange: #F14A16;
+}
+
+/* ----- 1. Base ----- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", Arial, sans-serif;
+  line-height: 1.6;
+  color: var(--offwhite);
+  background-color: var(--obsidian);
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a {
+  color: inherit;
+}
+
+/* ----- 2. Fonts and Colors ----- */
+h1,
+h2,
+h3 {
+  font-family: "Oswald", Arial, sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  line-height: 1.08;
+  margin-top: 0;
+}
+
+h1 {
+  font-size: 2.4rem;
+  margin-bottom: 16px;
+}
+
+h2 {
+  font-size: 1.85rem;
+  margin-bottom: 14px;
+}
+
+h3 {
+  font-size: 1.35rem;
+  margin-bottom: 10px;
+}
+
+.section-label,
+.card-tag {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 0.875rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin: 0 0 10px 0;
+}
+
+.muted-text {
+  color: var(--muted-text);
+}
+
+.button {
+  display: inline-block;
+  padding: 14px 28px;
+  border-radius: 999px;
+  border: 2px solid var(--orange);
+  background-color: var(--orange);
+  color: var(--obsidian);
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: var(--offwhite);
+  border-color: var(--offwhite);
+  color: var(--obsidian);
+}
+
+.button-secondary {
+  background-color: var(--midnight);
+  color: var(--offwhite);
+  border-color: var(--slate);
+}
+
+.button-secondary:hover {
+  background-color: var(--obsidian);
+  border-color: var(--orange);
+  color: var(--offwhite);
+}
+
+/* ----- 3. Header and Menu (Flexbox) ----- */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding: 16px 20px;
+  background-color: var(--obsidian);
+  border-bottom: 1px solid var(--slate);
+}
+
+.logo {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 2.1rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-decoration: none;
+  color: var(--offwhite);
+  line-height: 1;
+}
+
+.logo sup {
+  font-size: 0.4em;
+  color: var(--muted-text);
+}
+
+.header-status {
+  display: none;
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--muted-text);
+}
+
+.status-dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--orange);
+  margin-right: 6px;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.menu a {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 1rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--offwhite);
+  padding: 4px 0;
+}
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+  color: var(--orange);
+  border-bottom: 2px solid var(--orange);
+}
+
+/* ----- 4. Home Page ----- */
+main > section {
+  padding: 48px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.hero {
+  display: grid;
+  gap: 28px;
+  background-color: var(--obsidian);
+  border-bottom: 1px solid var(--slate);
+}
+
+.hero-copy {
+  color: var(--muted-text);
+  margin: 0 0 24px 0;
+  max-width: 54ch;
+}
+
+.hero-copy strong {
+  color: var(--offwhite);
+  font-weight: 600;
+}
+
+.hero-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.hero-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--slate);
+}
+
+.strip-label {
+  margin: 0;
+  font-size: 0.8rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--muted-text);
+}
+
+.strip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-family: "Oswald", Arial, sans-serif;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--offwhite);
+}
+
+.about-section,
+.services-section,
+.topic-section {
+  display: grid;
+  gap: 16px;
+  border-bottom: 1px solid var(--slate);
+}
+
+.about-lead {
+  font-size: 1.05rem;
+  color: var(--offwhite);
+  max-width: 64ch;
+  margin-top: 0;
+}
+
+.stats-grid {
+  display: grid;
+  gap: 18px;
+  list-style: none;
+  margin: 28px 0 0 0;
+  padding: 24px 0 0 0;
+  border-top: 1px solid var(--slate);
+}
+
+.stat-item {
+  background-color: var(--midnight);
+  border: 1px solid var(--slate);
+  border-radius: 8px;
+  padding: 20px;
+}
+
+.stat-number {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1;
+  color: var(--orange);
+  margin: 0 0 8px 0;
+}
+
+.stat-label {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--muted-text);
+}
+
+.pillars-section {
+  border-bottom: 1px solid var(--slate);
+}
+
+.feature-list {
+  display: grid;
+  gap: 20px;
+  list-style: none;
+  margin: 24px 0 0 0;
+  padding: 0;
+}
+
+.feature-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background-color: var(--midnight);
+  border: 1px solid var(--slate);
+  border-top: 3px solid var(--orange);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.feature-card p {
+  color: var(--muted-text);
+}
+
+.card-meta {
+  margin: 16px 0 0 0;
+  padding-top: 14px;
+  border-top: 1px solid var(--slate);
+}
+
+.card-meta a {
+  font-family: "Oswald", Arial, sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  text-decoration: none;
+  color: var(--orange);
+}
+
+.card-meta a:hover {
+  color: var(--offwhite);
+}
+
+.service-list {
+  list-style: none;
+  margin: 20px 0 0 0;
+  padding: 0;
+}
+
+.service-row {
+  display: grid;
+  gap: 8px;
+  padding: 20px 0;
+  border-top: 1px solid var(--slate);
+}
+
+.service-num {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 1.15rem;
+  letter-spacing: 0.12em;
+  color: var(--orange);
+}
+
+.service-info p {
+  margin: 0;
+  color: var(--muted-text);
+  max-width: 58ch;
+}
+
+.cta-band {
+  display: grid;
+  gap: 20px;
+  background-color: var(--midnight);
+}
+
+.cta-content p {
+  color: var(--muted-text);
+  margin-top: 0;
+  margin-bottom: 20px;
+}
+
+/* ----- 5. Other Pages (Experience & Table) ----- */
+.page-intro {
+  background-color: var(--midnight);
+  border-bottom: 1px solid var(--slate);
+}
+
+.table-section {
+  border-bottom: 1px solid var(--slate);
+}
+
+.table-wrap {
+  overflow-x: auto;
+  margin-top: 16px;
+}
+
+.pillars-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--midnight);
+  border: 1px solid var(--slate);
+}
+
+.pillars-table caption {
+  text-align: left;
+  font-weight: 600;
+  color: var(--muted-text);
+  margin-bottom: 10px;
+}
+
+.pillars-table th,
+.pillars-table td {
+  padding: 10px 10px;
+  text-align: left;
+  border-bottom: 1px solid var(--slate);
+}
+
+.pillars-table thead th {
+  background-color: var(--obsidian);
+  color: var(--orange);
+  font-family: "Oswald", Arial, sans-serif;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+/* ----- 6. Form ----- */
+.contact-section {
+  display: grid;
+  gap: 32px;
+}
+
+.contact-info {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
+.info-card {
+  background-color: var(--midnight);
+  border: 1px solid var(--slate);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.contact-form fieldset {
+  background-color: var(--midnight);
+  border: 1px solid var(--slate);
+  border-radius: 8px;
+  padding: 24px;
+  margin: 0;
+}
+
+.contact-form legend {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 1.25rem;
+  text-transform: uppercase;
+  color: var(--orange);
+  padding: 0 8px;
+}
+
+.field {
+  margin-bottom: 18px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: var(--offwhite);
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--slate);
+  border-radius: 8px;
+  background-color: var(--obsidian);
+  color: var(--offwhite);
+  font: inherit;
+}
+
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--orange);
+  outline-offset: 2px;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* ----- 7. Footer ----- */
+.site-footer {
+  border-top: 1px solid var(--slate);
+  background-color: var(--obsidian);
+}
+
+.footer-top {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  display: grid;
+  gap: 28px;
+}
+
+.footer-email {
+  color: var(--orange);
+  font-weight: 600;
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 8px;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: var(--offwhite);
+}
+
+.footer-links a:hover {
+  color: var(--orange);
+}
+
+.footer-banner {
+  background-color: var(--orange);
+  color: var(--obsidian);
+  padding: 28px 20px;
+}
+
+.banner-logo {
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 0.9;
+  margin: 0 0 12px 0;
+}
+
+.banner-logo sup {
+  font-size: 0.35em;
+}
+
+.banner-copy {
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ----- 8. Tablets and Larger (600px) ----- */
+@media (min-width: 600px) {
+  .stats-grid,
+  .feature-list,
+  .footer-top {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+  }
+
+  .service-row {
+    grid-template-columns: 64px 1fr;
+    align-items: start;
+  }
+
+  .pillars-table th,
+  .pillars-table td {
+    padding: 12px 14px;
+  }
+}
+
+/* ----- 9. Desktops (900px) ----- */
+@media (min-width: 900px) {
+  h1 {
+    font-size: 3.75rem;
+  }
+
+  h2 {
+    font-size: 2.5rem;
+  }
+
+  .site-header {
+    padding: 20px 40px;
+  }
+
+  .logo {
+    font-size: 2.75rem;
+  }
+
+  .header-status {
+    display: block;
+  }
+
+  main > section {
+    padding: 64px 40px;
+  }
+
+  .hero {
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 32px 48px;
+  }
+
+  .hero-strip {
+    grid-column: 1 / -1;
+  }
+
+  .about-section,
+  .services-section,
+  .topic-section {
+    grid-template-columns: 220px 1fr;
+    gap: 40px;
+    align-items: start;
+  }
+
+  .cta-band {
+    grid-template-columns: 1.2fr 1fr;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .contact-section {
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .footer-banner {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    padding: 36px 40px;
+  }
+
+  .banner-logo {
+    font-size: 5.5rem;
+    margin: 0;
+  }
+}
+
+/* ----- 10. Milestone 3: Form Message & Mobile Menu Button ----- */
+.form-message {
+  margin: 0 0 20px 0;
+  padding: 16px 20px;
+  border: 1px solid var(--slate);
+  border-left: 4px solid var(--orange);
+  border-radius: 8px;
+  background-color: var(--midnight);
+  color: var(--offwhite);
+  font-weight: 600;
+}
+
+.form-message:empty {
+  display: none;
+}
+
+.menu-button {
+  display: none;
+  padding: 8px 18px;
+  border: 2px solid var(--orange);
+  border-radius: 999px;
+  background-color: var(--midnight);
+  color: var(--offwhite);
+  font-family: "Oswald", Arial, sans-serif;
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.menu-button:hover {
+  background-color: var(--orange);
+  border-color: var(--offwhite);
+  color: var(--obsidian);
+}
+
+@media (max-width: 599px) {
+  .menu-button {
+    display: inline-block;
+  }
+
+  .site-header nav {
+    flex-basis: 100%;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .menu.is-open {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid var(--slate);
+  }
+}

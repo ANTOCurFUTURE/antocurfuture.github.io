@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | ANTOC UR Future</title>
+  <meta name="description" content="Connect with ANTOC UR Future about the Tech Lab cyber blueprint, Sound Vault music, or Streetwear drops.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Oswald:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="logo" href="index.html">ANTOC<sup>&reg;</sup></a>
+    <p class="header-status"><span class="status-dot" aria-hidden="true"></span> Available for projects &bull; Los Angeles</p>
+    <button type="button" class="menu-button" aria-controls="main-menu" aria-expanded="false">Menu</button>
+    <nav aria-label="Main menu">
+      <ul class="menu" id="main-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-intro">
+      <p class="section-label">(GET IN TOUCH)</p>
+      <h1>Let&rsquo;s Work Together.</h1>
+      <p class="hero-copy">Reach out about the Tech Lab beginner blueprint, Sound Vault collaborations, or upcoming streetwear drops.</p>
+    </section>
+
+    <section class="contact-section">
+      <div class="contact-info">
+        <div class="info-card">
+          <p class="card-tag">[01] Direct Line</p>
+          <h2>Start the Conversation</h2>
+          <p>Whether you are taking your first step in computing or building something creative, send a note and expect a personal reply.</p>
+        </div>
+        <div class="info-card">
+          <p class="card-tag">[02] Studio Details</p>
+          <h2>Reach ANTOC</h2>
+          <p><strong>Email:</strong> <a class="footer-email" href="mailto:hello@antocurfuture.com">hello@antocurfuture.com</a></p>
+          <p><strong>Location:</strong> Los Angeles, CA</p>
+        </div>
+      </div>
+
+      <div class="contact-form-wrap">
+        <p class="form-message" id="form-message" role="status"></p>
+
+        <form class="contact-form" action="#" method="get">
+          <fieldset>
+            <legend>Send a Message to ANTOC UR Future</legend>
+
+            <div class="field">
+              <label for="full-name">Full Name (required)</label>
+              <input type="text" id="full-name" name="full-name" autocomplete="name" required>
+            </div>
+
+            <div class="field">
+              <label for="email">Email Address (required)</label>
+              <input type="email" id="email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="field">
+              <label for="pillar">Which pillar brings you here? (required)</label>
+              <select id="pillar" name="pillar" required>
+                <option value="">-- Choose a pillar --</option>
+                <option value="tech-lab">Tech Lab / Cyber Blueprint</option>
+                <option value="sound-vault">Sound Vault / Music</option>
+                <option value="streetwear">Streetwear Drop</option>
+                <option value="general">General / Collaboration</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="message">Message (required)</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button class="button" type="submit">Send Message</button>
+              <button class="button button-secondary" type="reset">Clear Form</button>
+            </div>
+          </fieldset>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="footer-col">
+        <p class="section-label">Direct Contact</p>
+        <p><a class="footer-email" href="mailto:hello@antocurfuture.com">hello@antocurfuture.com</a></p>
+        <p class="muted-text">Los Angeles, CA</p>
+      </div>
+      <div class="footer-col">
+        <p class="section-label">Navigation</p>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experience.html">Experience</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <p class="section-label">Core Pillars</p>
+        <ul class="footer-links">
+          <li><a href="experience.html#tech-lab">Tech Lab</a></li>
+          <li><a href="experience.html#sound-vault">Sound Vault</a></li>
+          <li><a href="experience.html#streetwear-drop">Streetwear Drop</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-banner">
+      <p class="banner-logo">ANTOC<sup>&reg;</sup></p>
+      <p class="banner-copy">&copy; 2026 ANTOC UR Future. Created by Carra Hines.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
